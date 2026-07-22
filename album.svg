@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1080"
+   height="1080"
+   viewBox="0 0 285.74999 285.75"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient39">
+      <stop
+         style="stop-color:#ffc9f7;stop-opacity:1;"
+         offset="0"
+         id="stop40" />
+      <stop
+         style="stop-color:#aaf2ff;stop-opacity:1;"
+         offset="1"
+         id="stop41" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#linearGradient39"
+       id="linearGradient41"
+       x1="2.5897052"
+       y1="1.8131852"
+       x2="284.90555"
+       y2="283.73981"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <rect
+     style="fill:url(#linearGradient41);fill-opacity:1;stroke:none;stroke-width:9.525"
+     id="rect1"
+     width="289.32645"
+     height="289.00797"
+     x="-1.4163569"
+     y="-2.4786246"
+     ry="2.7434466" />
+  <g
+     id="layer1"
+     transform="matrix(0.83804509,0,0,0.83804509,23.139308,23.139307)"
+     style="stroke-width:20.5215;stroke-dasharray:none">
+    <path
+       id="path3"
+       style="fill:#f2f2f2;fill-opacity:1;stroke:#bfbfbf;stroke-width:20.5215;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+       d="M 142.875,5.3554001 A 137.51972,137.51973 0 0 0 5.3553997,142.875 137.51972,137.51973 0 0 0 142.875,280.39459 137.51972,137.51973 0 0 0 280.3946,142.875 137.51972,137.51973 0 0 0 142.875,5.3554001 Z m 0,97.1871699 A 40.332679,40.332681 0 0 1 183.20743,142.875 40.332679,40.332681 0 0 1 142.875,183.20743 40.332679,40.332681 0 0 1 102.54205,142.875 40.332679,40.332681 0 0 1 142.875,102.54257 Z" />
+  </g>
+</svg>

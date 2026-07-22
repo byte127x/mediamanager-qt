@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/ImgAssets">
+        <file>bg.png</file>
+        <file>Assets/backward-step-solid-full.svg</file>
+        <file>Assets/forward-step-solid-full.svg</file>
+        <file>Assets/gear-solid-full.svg</file>
+        <file>Assets/pause-solid-full.svg</file>
+        <file>Assets/play-solid-full.svg</file>
+        <file>Assets/repeat-solid-full.svg</file>
+        <file>Assets/shuffle-solid-full.svg</file>
+        <file>Assets/bars-solid-full.svg</file>
+        <file>Assets/volume-high-solid-full.svg</file>
+        <file>album.svg</file>
+    </qresource>
+    <qresource prefix="/"/>
+</RCC>

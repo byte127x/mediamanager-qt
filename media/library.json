@@ -1,0 +1,27 @@
+{
+    "songs": [
+        ["Soda Pop", 0, ["HUNTR/X", "KPOP Demon Hunters Cast"], "/home/emily/Music/Soundtrack/2025 - KPOP DEMON HUNTERS/03 - Soda Pop.m4a", [1, 3], "ur my soda pop bbg"],
+        ["Takedown", 0, ["HUNTR/X", "KPOP Demon Hunters Cast"], "/home/emily/Music/Soundtrack/2025 - KPOP DEMON HUNTERS/06 - Takedown.m4a", [1, 6]],
+        ["What It Sounds Like", 0, ["HUNTR/X", "KPOP Demon Hunters Cast"], "/home/emily/Music/Soundtrack/2025 - KPOP DEMON HUNTERS/09 - What It Sounds Like.m4a", [1, 9], "insert EPIC lyrics here"],
+
+        ["心を震わせて", 1, ["SpecialThanks"], "/home/emily/Music/SpecialThanks/2017 - Anthem/06 - 心を震わせて.m4a", [1, 6], "japanese lyrs"],
+
+        ["Back In The U.S.S.R.", 2, ["The Beatles"], "/home/emily/Music/The Beatles/1968 - The Beatles/01 - Back In The U.S.S.R..m4a", [1, 1]],
+        ["Helter Skelter", 2, ["The Beatles"], "/home/emily/Music/The Beatles/1968 - The Beatles/06 - Helter Skelter.m4a", [2, 6]],
+        ["Come Together", 3, ["The Beatles"], "/home/emily/Music/The Beatles/1969 - Abbey Road/01 - Come Together.m4a", [1, 1]],
+    ],
+    "albums": [
+        ["KPOP Demon Hunters (Soundtrack)", "Sountrack", [0, 1, 2], ["K-Pop", "Film"], 2025],
+        ["Anthem", "SpecialThanks", [3], ["Pop-Punk", "Rock"], 2017],
+        ["The Beatles (White Album)", "The Beatles", [4, 5], ["Classic Rock"], 1968, "/home/emily/Music/The Beatles/1968 - The Beatles/cover.jpg"],
+        ["Abbey Road", "The Beatles", [6], ["Rock"], 1968]
+    ],
+    "artists": {
+        "Soundtrack": [[0], "the EPIC bio behind music soundtracks", "/home/emily/Pictures/reel.png"],
+        "SpecialThanks": [[1], "SpecialThanks is a punk rock band from Aichi Prefecture, Japan. They are currently signed by KOGA/Groovy Drunker Records. The band is made up of Misaki (vocal & guitar), Yoshida (drums)"],
+        "The Beatles": [[2, 3]]
+    },
+    "playlists": [
+        [[0, 1, 3, 5], "these songs are fire ngl", "no description needed.", "9/1/2025", "/home/emily/Pictures/WindowsEm.png"]
+    ]
+}
